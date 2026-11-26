@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>South Sudan Churn Predictor</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
-<header><div class="brand"><div class="mark">SS</div><div><h1>South Sudan Churn Predictor</h1><p>Machine Learning Customer Churn Prediction System</p></div></div></header>
+<header><div class="brand"><img src="{{ url_for('static', filename='logo.png') }}" alt="South Sudan Churn Predictor Logo" style="width:120px; height:auto; object-fit:contain;"><div><h1>South Sudan Churn Predictor</h1><p>Machine Learning Customer Churn Prediction System</p></div></div></header>
 <main><section class="intro"><span class="badge">Final-Year Project Prototype</span><h2>Customer churn risk assessment</h2><p>Enter a customer's service and account information. The trained Random Forest model estimates churn probability and assigns a clear risk level.</p></section>
 {% if error %}<div class="error">{{ error }}</div>{% endif %}
 <form method="post"><div class="card"><h3>Customer & account details</h3><div class="grid">
